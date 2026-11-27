@@ -1,43 +1,58 @@
-# Hello Everyone 👋
+<div align="center">
 
-![Another Gif](https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif)
----
+# ¡Hola! Soy ZDerkzx 👋
 
-## Lo que sé
-Una sección rápida sobre las tecnologías y áreas en las que tengo experiencia:
+### Programador backend joven, curioso y siempre aprendiendo
 
-- ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)  ![Backend](https://img.shields.io/badge/-Backend-00C853?style=flat-square)
-- ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)  ![Mensajería](https://img.shields.io/badge/-Mensajería-FF6A00?style=flat-square)
-- ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)  ![Base de datos](https://img.shields.io/badge/-Base%20de%20datos-47A248?style=flat-square)
-- ![Redes](https://img.shields.io/badge/Redes-TCP%2C%20UDP%2C%20WebSockets-blue?style=flat)  ![Networking](https://img.shields.io/badge/-Networking-0078D4?style=flat-square)
-- ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)  ![Scripting](https://img.shields.io/badge/-Scripting-3776AB?style=flat-square)
+Me gusta construir servicios y explorar cómo funciona la tecnología. Actualmente también estoy aprendiendo **electrónica** y profundizando en **C/C++**.
 
-## Aprendiendo
-- ![OCaml](https://img.shields.io/badge/OCaml-3C873A?style=flat&logo=ocaml&logoColor=white)  ![Aprendiendo](https://img.shields.io/badge/-Aprendiendo-FFD54F?style=flat-square)
-- ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)  ![Aprendiendo](https://img.shields.io/badge/-Aprendiendo-FFD54F?style=flat-square)
+[![Profile views](https://komarev.com/ghpvc/?username=ZDerkzx&style=for-the-badge&color=7C3AED)](https://github.com/ZDerkzx)
 
-- 🔭 I’m currently working on **DugonSNAP** https://onelty-tech.pw/dugonsnap
-- 🌱 I’m currently learning **OCaml** and **C**.
-- 📫 How to contact me: **itzderkz** (on Discord).
-- 🙂 I like to learn new technologies.
-- 🎶 I love **Phonk** music and **Funk**.
-- 💻 I am in a startup called **"Onelty-Tech"** https://onelty-tech.pw/
-
-## Tools
-![GitHub Desktop](https://img.shields.io/badge/-GitHub%20Desktop-181717?style=flat&logo=github&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)
-![XAMP-VHosts](https://img.shields.io/badge/%20XAMP-VHost%20-blue)
-![UniServer Zero](https://img.shields.io/badge/-UniServer%20Zero-0078D4?style=flat&logo=windows&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/-VirtualBox-183A61?style=flat&logo=virtualbox&logoColor=white)
-
-## GitHub Statistics 📊
-
-![github-stats](https://stats.hyo.dev/api/github-stats-advanced?login=ZDerkzx)
-
-![github-trophies](https://stats.hyo.dev/api/github-trophies?login=ZDerkzx)
-
-![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=ZDerkzx&theme=dark)
-
+</div>
 
 ---
+
+## 🧑‍💻 Sobre mí
+
+- ⚙️ Enfocado en desarrollo **backend**.
+- 🔭 Con conocimientos en **Golang, Python, MongoDB, RabbitMQ y gRPC**.
+- 🔌 Últimamente aprendiendo **electrónica**.
+- 🌱 Estudiando **C y C++**.
+
+## 🛠️ Tecnologías
+
+<div align="center">
+
+![Golang](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge&logo=google&logoColor=white)
+
+### Aprendiendo
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Electronics](https://img.shields.io/badge/Electrónica-7C3AED?style=for-the-badge&logo=arduino&logoColor=white)
+
+</div>
+
+## 📊 Estadísticas de GitHub
+
+<div align="center">
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=ZDerkzx&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ZDerkzx&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=ZDerkzx&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+<div align="center">
+
+*Creando, aprendiendo y mejorando un poco cada día.* 🚀
+
+</div>
