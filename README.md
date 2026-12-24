@@ -10,7 +10,7 @@ Soy **programador backend** y **futuro ingeniero mecatrónico**. Aprendo por mi 
 - devzero@lab:~$ whoami
   Dilan | backend dev | futuro ing. mecatrónico
 - devzero@lab:~$ cat mision.txt
-  Resolver problemas reales con código y circuitos
+  Resolver problemas reales mediante el software y hardware.
 - devzero@lab:~$ ./aprender --modo=autodidacta
   [██████████] curiosidad al 100%
 ```
