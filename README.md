@@ -16,7 +16,7 @@ Soy **programador backend** y **futuro ingeniero mecatrónico**. Aprendo por mi 
 ```
 
 > [!CAUTION]
-> **Proyecto en curso:** llevar mi código del servidor al mundo físico ⚡🤖
+> **Proyecto en curso:** llevar mi código del servidor al mundo físico.
 
 ```go
 package main
