@@ -1,6 +1,6 @@
 ![Dilan | Devzero](https://capsule-render.vercel.app/api?type=venom&color=0:ff1e1e,100:4d0000&height=260&text=DEVZERO&fontSize=80&fontColor=ffffff&stroke=ff2e2e&strokeWidth=2&animation=fadeIn&desc=Dilan%20%7C%20ItzDerkz&descAlignY=72&descSize=20)
 
-[![Presentación animada](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=FF2E2E&width=700&lines=Hola%2C+soy+Dilan+%F0%9F%91%8B;Programador+Backend+%7C+Golang+%2B+Python;Futuro+Ingeniero+Mecatr%C3%B3nico;Construyo+cosas+que+resuelven+problemas)](https://github.com/TU_USUARIO)
+[![Presentación animada](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=FF2E2E&width=700&lines=Hola%2C+soy+Dilan+%F0%9F%91%8B;Programador+Backend+%7C+Golang+%2B+Python;Futuro+Ingeniero+Mecatr%C3%B3nico;Construyo+cosas+que+resuelven+problemas)](https://github.com/ZDerkzx)
 
 ### 🔴 Hola, soy **Dilan**, alias **Devzero** / **ItzDerkz**
 
@@ -47,29 +47,31 @@ func main() {
 ## 🗺️ Mi ruta
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#8b0000','primaryTextColor':'#ffffff','primaryBorderColor':'#ff2e2e','lineColor':'#ff2e2e'}}}%%
 flowchart LR
     A[💻 Backend] --> B[⚡ Electrónica]
     B --> C[🤖 Robótica]
     A --> D[🧠 IA y Deep Learning]
     C --> E[🦾 Ing. Mecatrónico]
     D --> E
+    classDef rojo fill:#8b0000,stroke:#ff2e2e,color:#ffffff
+    class A,B,C,D,E rojo
+    linkStyle default stroke:#ff2e2e
 ```
 
 ![separador](https://capsule-render.vercel.app/api?type=rect&color=0:1a0000,50:ff1e1e,100:1a0000&height=3)
 
 ## 📊 Estadísticas
 
-![Estadísticas](https://github-stats-extended.vercel.app/api?username=TU_USUARIO&show_icons=true&hide_border=true&bg_color=0d0000&title_color=ff2e2e&icon_color=ff4d4d&text_color=ffffff&ring_color=ff2e2e) ![Lenguajes](https://github-stats-extended.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&hide_border=true&bg_color=0d0000&title_color=ff2e2e&text_color=ffffff)
+![Estadísticas](https://github-stats-extended.vercel.app/api?username=ZDerkzx&show_icons=true&hide_border=true&bg_color=0d0000&title_color=ff2e2e&icon_color=ff4d4d&text_color=ffffff&ring_color=ff2e2e) ![Lenguajes](https://github-stats-extended.vercel.app/api/top-langs/?username=ZDerkzx&layout=compact&hide_border=true&bg_color=0d0000&title_color=ff2e2e&text_color=ffffff)
 
-![Racha](https://streak-stats.demolab.com?user=TU_USUARIO&hide_border=true&background=0D0000&ring=FF2E2E&fire=FF4D4D&currStreakLabel=FF2E2E&sideLabels=FF6666&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=B36B6B)
+![Racha](https://streak-stats.demolab.com?user=ZDerkzx&hide_border=true&background=0D0000&ring=FF2E2E&fire=FF4D4D&currStreakLabel=FF2E2E&sideLabels=FF6666&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=B36B6B)
 
-![Visitas](https://komarev.com/ghpvc/?username=TU_USUARIO&color=b30000&style=for-the-badge&label=VISITAS)
+![Visitas](https://komarev.com/ghpvc/?username=ZDerkzx&color=b30000&style=for-the-badge&label=VISITAS)
 
-![Seguidores](https://img.shields.io/github/followers/TU_USUARIO?style=for-the-badge&logo=github&color=b30000&labelColor=1a0000&label=SEGUIDORES) ![Estrellas](https://img.shields.io/github/stars/TU_USUARIO?style=for-the-badge&logo=github&color=b30000&labelColor=1a0000&label=ESTRELLAS)
+![Seguidores](https://img.shields.io/github/followers/ZDerkzx?style=for-the-badge&logo=github&color=b30000&labelColor=1a0000&label=SEGUIDORES) ![Estrellas](https://img.shields.io/github/stars/ZDerkzx?style=for-the-badge&logo=github&color=b30000&labelColor=1a0000&label=ESTRELLAS)
 
-![Lenguajes en dona](https://github-stats-extended.vercel.app/api/top-langs/?username=TU_USUARIO&layout=donut-vertical&hide_border=true&bg_color=0d0000&title_color=ff2e2e&text_color=ffffff)
+![Lenguajes en dona](https://github-stats-extended.vercel.app/api/top-langs/?username=ZDerkzx&layout=donut-vertical&hide_border=true&bg_color=0d0000&title_color=ff2e2e&text_color=ffffff)
 
-![Resumen del perfil](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TU_USUARIO&theme=radical)
+![Resumen del perfil](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ZDerkzx&theme=radical)
 
 ![pie](https://capsule-render.vercel.app/api?type=waving&color=0:ff1e1e,50:8b0000,100:1a0000&height=140&section=footer&text=Si%20no%20existe%2C%20lo%20construyo&fontSize=26&fontColor=ffffff&fontAlignY=70)
