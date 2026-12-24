@@ -6,6 +6,10 @@
 
 Soy **programador backend** y **futuro ingeniero mecatrónico**. Aprendo por mi cuenta porque me encanta descubrir cosas nuevas, y disfruto desarrollar proyectos que **resuelvan problemas reales**. Últimamente ando metido en la **electrónica**, la **robótica** y la **inteligencia artificial**.
 
+**📡 Agrégame en Discord:**
+
+![Discord: itzderkz](https://img.shields.io/badge/Discord-itzderkz-b30000?style=for-the-badge&logo=discord&logoColor=white&labelColor=1a0000)
+
 ```diff
 - devzero@lab:~$ whoami
   Dilan | backend dev | futuro ing. mecatrónico
@@ -73,6 +77,10 @@ flowchart LR
 | ![Estadísticas](https://github-stats-extended.vercel.app/api?username=ZDerkzx&show_icons=true&hide_border=true&bg_color=0d0000&title_color=ff2e2e&icon_color=ff4d4d&text_color=ffffff&ring_color=ff2e2e) | ![Lenguajes en dona](https://github-stats-extended.vercel.app/api/top-langs/?username=ZDerkzx&layout=donut-vertical&hide_border=true&bg_color=0d0000&title_color=ff2e2e&text_color=ffffff) |
 |:---:|:---:|
 | ![Racha](https://streak-stats.demolab.com?user=ZDerkzx&hide_border=true&background=0D0000&ring=FF2E2E&fire=FF4D4D&currStreakLabel=FF2E2E&sideLabels=FF6666&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=B36B6B) | ![Lenguajes](https://github-stats-extended.vercel.app/api/top-langs/?username=ZDerkzx&layout=compact&hide_border=true&bg_color=0d0000&title_color=ff2e2e&text_color=ffffff) |
+
+![Calendario de contribuciones en rojo](https://ghchart.rshah.org/ff2e2e/ZDerkzx)
+
+![Horas más productivas](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ZDerkzx&theme=radical&utcOffset=-6)
 
 ![Visitas](https://komarev.com/ghpvc/?username=ZDerkzx&color=b30000&style=for-the-badge&label=VISITAS)
 
