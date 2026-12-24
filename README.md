@@ -66,4 +66,10 @@ flowchart LR
 
 ![Visitas](https://komarev.com/ghpvc/?username=TU_USUARIO&color=b30000&style=for-the-badge&label=VISITAS)
 
+![Seguidores](https://img.shields.io/github/followers/TU_USUARIO?style=for-the-badge&logo=github&color=b30000&labelColor=1a0000&label=SEGUIDORES) ![Estrellas](https://img.shields.io/github/stars/TU_USUARIO?style=for-the-badge&logo=github&color=b30000&labelColor=1a0000&label=ESTRELLAS)
+
+![Lenguajes en dona](https://github-stats-extended.vercel.app/api/top-langs/?username=TU_USUARIO&layout=donut-vertical&hide_border=true&bg_color=0d0000&title_color=ff2e2e&text_color=ffffff)
+
+![Resumen del perfil](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TU_USUARIO&theme=radical)
+
 ![pie](https://capsule-render.vercel.app/api?type=waving&color=0:ff1e1e,50:8b0000,100:1a0000&height=140&section=footer&text=Si%20no%20existe%2C%20lo%20construyo&fontSize=26&fontColor=ffffff&fontAlignY=70)
