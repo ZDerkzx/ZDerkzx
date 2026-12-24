@@ -6,6 +6,18 @@
 
 Soy **programador backend** y **futuro ingeniero mecatrónico**. Aprendo por mi cuenta porque me encanta descubrir cosas nuevas, y disfruto desarrollar proyectos que **resuelvan problemas reales**. Últimamente ando metido en la **electrónica**, la **robótica** y la **inteligencia artificial**.
 
+```diff
+- devzero@lab:~$ whoami
+  Dilan | backend dev | futuro ing. mecatrónico
+- devzero@lab:~$ cat mision.txt
+  Resolver problemas reales con código y circuitos
+- devzero@lab:~$ ./aprender --modo=autodidacta
+  [██████████] curiosidad al 100%
+```
+
+> [!CAUTION]
+> **Proyecto en curso:** llevar mi código del servidor al mundo físico ⚡🤖
+
 ```go
 package main
 
@@ -34,17 +46,15 @@ func main() {
 }
 ```
 
-![separador](https://capsule-render.vercel.app/api?type=rect&color=0:1a0000,50:ff1e1e,100:1a0000&height=3)
-
-## 🧰 Arsenal
+![🧰 Arsenal](https://capsule-render.vercel.app/api?type=soft&color=0:4d0000,50:b30000,100:4d0000&height=70&text=%F0%9F%A7%B0%20Arsenal&fontSize=30&fontColor=ffffff)
 
 ![Go](https://img.shields.io/badge/Golang-8B0000?style=for-the-badge&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/Python-A50000?style=for-the-badge&logo=python&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-BF0000?style=for-the-badge&logo=mongodb&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-D90000?style=for-the-badge&logo=rabbitmq&logoColor=white) ![gRPC](https://img.shields.io/badge/gRPC-F20D0D?style=for-the-badge)
 
-## 🔬 En el laboratorio
+![🔬 En el laboratorio](https://capsule-render.vercel.app/api?type=soft&color=0:4d0000,50:b30000,100:4d0000&height=70&text=%F0%9F%94%AC%20En%20el%20laboratorio&fontSize=30&fontColor=ffffff)
 
 ![Electrónica](https://img.shields.io/badge/⚡_Electrónica-1a0000?style=for-the-badge) ![Robótica](https://img.shields.io/badge/🤖_Robótica-3d0000?style=for-the-badge) ![IA](https://img.shields.io/badge/🧠_Inteligencia_Artificial-600000?style=for-the-badge) ![Deep Learning](https://img.shields.io/badge/🔥_Deep_Learning-830000?style=for-the-badge)
 
-## 🗺️ Mi ruta
+![🗺️ Mi ruta](https://capsule-render.vercel.app/api?type=soft&color=0:4d0000,50:b30000,100:4d0000&height=70&text=%F0%9F%97%BA%EF%B8%8F%20Mi%20ruta&fontSize=30&fontColor=ffffff)
 
 ```mermaid
 flowchart LR
@@ -58,19 +68,15 @@ flowchart LR
     linkStyle default stroke:#ff2e2e
 ```
 
-![separador](https://capsule-render.vercel.app/api?type=rect&color=0:1a0000,50:ff1e1e,100:1a0000&height=3)
+![📊 Estadísticas](https://capsule-render.vercel.app/api?type=soft&color=0:4d0000,50:b30000,100:4d0000&height=70&text=%F0%9F%93%8A%20Estad%C3%ADsticas&fontSize=30&fontColor=ffffff)
 
-## 📊 Estadísticas
-
-![Estadísticas](https://github-stats-extended.vercel.app/api?username=ZDerkzx&show_icons=true&hide_border=true&bg_color=0d0000&title_color=ff2e2e&icon_color=ff4d4d&text_color=ffffff&ring_color=ff2e2e) ![Lenguajes](https://github-stats-extended.vercel.app/api/top-langs/?username=ZDerkzx&layout=compact&hide_border=true&bg_color=0d0000&title_color=ff2e2e&text_color=ffffff)
-
-![Racha](https://streak-stats.demolab.com?user=ZDerkzx&hide_border=true&background=0D0000&ring=FF2E2E&fire=FF4D4D&currStreakLabel=FF2E2E&sideLabels=FF6666&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=B36B6B)
+| ![Estadísticas](https://github-stats-extended.vercel.app/api?username=ZDerkzx&show_icons=true&hide_border=true&bg_color=0d0000&title_color=ff2e2e&icon_color=ff4d4d&text_color=ffffff&ring_color=ff2e2e) | ![Lenguajes en dona](https://github-stats-extended.vercel.app/api/top-langs/?username=ZDerkzx&layout=donut-vertical&hide_border=true&bg_color=0d0000&title_color=ff2e2e&text_color=ffffff) |
+|:---:|:---:|
+| ![Racha](https://streak-stats.demolab.com?user=ZDerkzx&hide_border=true&background=0D0000&ring=FF2E2E&fire=FF4D4D&currStreakLabel=FF2E2E&sideLabels=FF6666&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=B36B6B) | ![Lenguajes](https://github-stats-extended.vercel.app/api/top-langs/?username=ZDerkzx&layout=compact&hide_border=true&bg_color=0d0000&title_color=ff2e2e&text_color=ffffff) |
 
 ![Visitas](https://komarev.com/ghpvc/?username=ZDerkzx&color=b30000&style=for-the-badge&label=VISITAS)
 
 ![Seguidores](https://img.shields.io/github/followers/ZDerkzx?style=for-the-badge&logo=github&color=b30000&labelColor=1a0000&label=SEGUIDORES) ![Estrellas](https://img.shields.io/github/stars/ZDerkzx?style=for-the-badge&logo=github&color=b30000&labelColor=1a0000&label=ESTRELLAS)
-
-![Lenguajes en dona](https://github-stats-extended.vercel.app/api/top-langs/?username=ZDerkzx&layout=donut-vertical&hide_border=true&bg_color=0d0000&title_color=ff2e2e&text_color=ffffff)
 
 ![Resumen del perfil](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ZDerkzx&theme=radical)
 
